@@ -1,0 +1,31 @@
+title,property_type,state,district,locality,survey_number,area_value,area_unit,price_inr,owner_name,owner_phone
+Fictional farmland 01,agricultural_land,Punjab,Sample District,Fictional Locality 01,S-001,1,acre,250000,Sample Owner 01,9000000001
+Fictional farmland 02,agricultural_land,Haryana,Sample District,Fictional Locality 02,S-002,2.5,acre,400000,Sample Owner 02,9000000001
+Fictional plot 03,residential_plot,Maharashtra,Sample District,Fictional Locality 03,S-003,1200,sq_ft,900000,Sample Owner 03,9000000001
+Fictional plot 04,commercial_plot,Gujarat,Sample District,Fictional Locality 04,S-004,250,sq_m,1500000,Sample Owner 04,9000000001
+Fictional house 05,house,Karnataka,Sample District,Fictional Locality 05,S-005,1500,sq_ft,3500000,Sample Owner 05,9000000001
+Fictional apartment 06,apartment,Kerala,Sample District,Fictional Locality 06,S-006,900,sq_ft,2200000,Sample Owner 06,9000000001
+Fictional farmland 07,agricultural_land,Rajasthan,Sample District,Fictional Locality 07,S-007,3,hectare,800000,Sample Owner 07,9000000001
+Fictional plot 08,residential_plot,Tamil Nadu,Sample District,Fictional Locality 08,S-008,40,cent,1200000,Sample Owner 08,9000000001
+Fictional farmland 09,agricultural_land,Andhra Pradesh,Sample District,Fictional Locality 09,S-009,5,acre,1000000,Sample Owner 09,9000000001
+Fictional plot 10,commercial_plot,Telangana,Sample District,Fictional Locality 10,S-010,2,guntha,700000,Sample Owner 10,9000000001
+Fictional house 11,house,Uttar Pradesh,Sample District,Fictional Locality 11,S-011,1800,sq_ft,2800000,Sample Owner 11,9000000001
+Fictional apartment 12,apartment,West Bengal,Sample District,Fictional Locality 12,S-012,750,sq_ft,1900000,Sample Owner 12,9000000001
+Fictional farmland 13,agricultural_land,Madhya Pradesh,Sample District,Fictional Locality 13,S-013,2,acre,350000,Sample Owner 13,9000000001
+Fictional plot 14,residential_plot,Odisha,Sample District,Fictional Locality 14,S-014,180,sq_m,650000,Sample Owner 14,9000000001
+Fictional farmland 15,agricultural_land,Bihar,Sample District,Fictional Locality 15,S-015,1.5,acre,300000,Sample Owner 15,9000000001
+Fictional house 16,house,Goa,Sample District,Fictional Locality 16,S-016,1100,sq_ft,4200000,Sample Owner 16,9000000001
+Fictional apartment 17,apartment,Delhi,Sample District,Fictional Locality 17,S-017,680,sq_ft,5100000,Sample Owner 17,9000000001
+Fictional farmland 18,agricultural_land,Assam,Sample District,Fictional Locality 18,S-018,2,hectare,550000,Sample Owner 18,9000000001
+Fictional plot 19,commercial_plot,Chhattisgarh,Sample District,Fictional Locality 19,S-019,400,sq_ft,800000,Sample Owner 19,9000000001
+Fictional farmland 20,agricultural_land,Jharkhand,Sample District,Fictional Locality 20,S-020,3,acre,600000,Sample Owner 20,9000000001
+Fictional house 21,house,Himachal Pradesh,Sample District,Fictional Locality 21,S-021,1300,sq_ft,3000000,Sample Owner 21,9000000001
+Fictional apartment 22,apartment,Uttarakhand,Sample District,Fictional Locality 22,S-022,820,sq_ft,2100000,Sample Owner 22,9000000001
+Fictional farmland 23,agricultural_land,Manipur,Sample District,Fictional Locality 23,S-023,1,hectare,400000,Sample Owner 23,9000000001
+Fictional plot 24,residential_plot,Meghalaya,Sample District,Fictional Locality 24,S-024,22,guntha,500000,Sample Owner 24,9000000001
+Fictional farmland 25,agricultural_land,Nagaland,Sample District,Fictional Locality 25,S-025,2,acre,450000,Sample Owner 25,9000000001
+Fictional house 26,house,Sikkim,Sample District,Fictional Locality 26,S-026,1000,sq_ft,2600000,Sample Owner 26,9000000001
+Fictional plot 27,commercial_plot,Tripura,Sample District,Fictional Locality 27,S-027,300,sq_m,950000,Sample Owner 27,9000000001
+Fictional farmland 28,agricultural_land,Mizoram,Sample District,Fictional Locality 28,S-028,1.25,acre,350000,Sample Owner 28,9000000001
+Fictional apartment 29,apartment,Puducherry,Sample District,Fictional Locality 29,S-029,700,sq_ft,2400000,Sample Owner 29,9000000001
+Fictional farmland 30,agricultural_land,Arunachal Pradesh,Sample District,Fictional Locality 30,S-030,1,hectare,300000,Sample Owner 30,9000000001
