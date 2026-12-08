@@ -26,6 +26,11 @@ async def validation_error_handler(request: Request, exc: RequestValidationError
     )
 
 
-@app.get("/health")
-def health() -> dict[str, str]:
-    return {"status": "ok"}
+@app.get("/")
+def home():
+    return {
+        "project": "Zameen IQ",
+        "message": "Property Listings API is running",
+        "status": "success",
+        "documentation": "/docs"
+    }
